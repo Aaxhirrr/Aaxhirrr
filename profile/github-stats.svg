@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1100" height="660" viewBox="0 0 1100 660" role="img" aria-labelledby="titleId descId" data-theme="stats">
   <title id="titleId">Aashir Javed&apos;s Stats, Grade A++</title>
-  <desc id="descId">Grade A++, 710 pull requests, 564 merged pull requests, 93 repositories, 2,756,101 lines changed across authored pull requests, 7,663 contributions, 12 day current streak, 48 day longest streak</desc>
+  <desc id="descId">Grade A++, 753 pull requests, 573 merged pull requests, 93 repositories, 2,864,375 lines changed across authored pull requests, 0 contributions, 0 day current streak, 0 day longest streak</desc>
   <defs>
     <linearGradient id="activity-fill" x1="0" y1="0" x2="0" y2="1">
       <stop offset="0%" stop-color="#bf91f3" stop-opacity="0.46"/>
@@ -32,7 +32,7 @@
   <text class="kicker" x="56" y="58">AASHIR JAVED / GITHUB</text>
   <text class="title" x="56" y="112">Stats</text>
   <text class="eyebrow" x="56" y="136">PUBLIC + PRIVATE ACTIVITY</text>
-  <text class="eyebrow" x="1044" y="58" text-anchor="end">UPDATED DEC 23, 2026</text>
+  <text class="eyebrow" x="1044" y="58" text-anchor="end">UPDATED DEC 25, 2026</text>
   <text class="grade-label" x="1044" y="88" text-anchor="end">PROFILE GRADE</text>
   <text class="grade-value" data-testid="grade" x="1044" y="132" text-anchor="end">A++</text>
 
@@ -45,12 +45,12 @@
 
   <g transform="translate(254 176)">
     <text class="metric-label">PULL REQUESTS</text>
-    <text class="metric-value" data-testid="prs" y="45">710</text>
+    <text class="metric-value" data-testid="prs" y="45">753</text>
   </g>
 
   <g transform="translate(452 176)">
     <text class="metric-label">MERGED PRS</text>
-    <text class="metric-value" data-testid="prs_merged" y="45">564</text>
+    <text class="metric-value" data-testid="prs_merged" y="45">573</text>
   </g>
 
   <g transform="translate(650 176)">
@@ -60,33 +60,33 @@
 
   <g transform="translate(848 176)">
     <text class="metric-label">PR LINES CHANGED</text>
-    <text class="metric-value" data-testid="lines_changed" y="45">2.8M</text>
+    <text class="metric-value" data-testid="lines_changed" y="45">2.9M</text>
   </g>
 
   <line x1="56" y1="269" x2="1044" y2="269" stroke="#262b36"/>
 
   <g transform="translate(56 307)">
     <text class="section-label">TOTAL CONTRIBUTIONS</text>
-    <text class="streak-value" data-testid="total_contributions" y="50">7,663</text>
+    <text class="streak-value" data-testid="total_contributions" y="50">0</text>
     <text class="streak-note" y="79">SINCE NOV 2023</text>
   </g>
   <g transform="translate(420 307)">
     <text class="section-label">CURRENT STREAK</text>
-    <text class="streak-value streak-current" data-testid="current_streak" y="50">12 days</text>
-    <text class="streak-note" y="79">DEC 12 – DEC 23</text>
+    <text class="streak-value streak-current" data-testid="current_streak" y="50">0 days</text>
+    <text class="streak-note" y="79">DEC 25 – DEC 24</text>
   </g>
   <g transform="translate(784 307)">
     <text class="section-label">LONGEST STREAK</text>
-    <text class="streak-value streak-longest" data-testid="longest_streak" y="50">48 days</text>
-    <text class="streak-note" y="79">JUL 8 – AUG 24</text>
+    <text class="streak-value streak-longest" data-testid="longest_streak" y="50">0 days</text>
+    <text class="streak-note" y="79">NO ACTIVE STREAK</text>
   </g>
 
   <line x1="56" y1="418" x2="1044" y2="418" stroke="#262b36"/>
   <text class="eyebrow" x="56" y="454">CONTRIBUTIONS · LAST 12 MONTHS</text>
-  <text class="eyebrow" x="1044" y="454" text-anchor="end">PEAK 827 / WEEK</text>
+  <text class="eyebrow" x="1044" y="454" text-anchor="end">PEAK 1 / WEEK</text>
   <line x1="56" y1="578" x2="1044" y2="578" stroke="#262b36"/>
-  <path d="M56.0 577.0 L75.4 576.9 L94.7 575.5 L114.1 577.5 L133.5 574.7 L152.9 575.4 L172.2 575.6 L191.6 576.0 L211.0 570.3 L230.4 575.1 L249.7 573.1 L269.1 576.0 L288.5 573.2 L307.8 575.2 L327.2 573.7 L346.6 575.2 L366.0 574.1 L385.3 573.9 L404.7 576.7 L424.1 577.1 L443.5 576.6 L462.8 574.6 L482.2 573.7 L501.6 575.0 L520.9 574.0 L540.3 569.2 L559.7 573.6 L579.1 570.6 L598.4 486.6 L617.8 474.0 L637.2 483.9 L656.5 513.7 L675.9 508.0 L695.3 549.8 L714.7 553.6 L734.0 530.3 L753.4 551.3 L772.8 561.7 L792.2 565.8 L811.5 569.7 L830.9 569.7 L850.3 565.7 L869.6 570.2 L889.0 566.3 L908.4 573.5 L927.8 574.7 L947.1 576.1 L966.5 574.9 L985.9 563.7 L1005.3 575.4 L1024.6 572.3 L1044.0 562.9 L1044 578 L56 578 Z" fill="url(#activity-fill)"/>
-  <path d="M56.0 577.0 L75.4 576.9 L94.7 575.5 L114.1 577.5 L133.5 574.7 L152.9 575.4 L172.2 575.6 L191.6 576.0 L211.0 570.3 L230.4 575.1 L249.7 573.1 L269.1 576.0 L288.5 573.2 L307.8 575.2 L327.2 573.7 L346.6 575.2 L366.0 574.1 L385.3 573.9 L404.7 576.7 L424.1 577.1 L443.5 576.6 L462.8 574.6 L482.2 573.7 L501.6 575.0 L520.9 574.0 L540.3 569.2 L559.7 573.6 L579.1 570.6 L598.4 486.6 L617.8 474.0 L637.2 483.9 L656.5 513.7 L675.9 508.0 L695.3 549.8 L714.7 553.6 L734.0 530.3 L753.4 551.3 L772.8 561.7 L792.2 565.8 L811.5 569.7 L830.9 569.7 L850.3 565.7 L869.6 570.2 L889.0 566.3 L908.4 573.5 L927.8 574.7 L947.1 576.1 L966.5 574.9 L985.9 563.7 L1005.3 575.4 L1024.6 572.3 L1044.0 562.9" fill="none" stroke="url(#activity-line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+  <path d="M56.0 578.0 L75.4 578.0 L94.7 578.0 L114.1 578.0 L133.5 578.0 L152.9 578.0 L172.2 578.0 L191.6 578.0 L211.0 578.0 L230.4 578.0 L249.7 578.0 L269.1 578.0 L288.5 578.0 L307.8 578.0 L327.2 578.0 L346.6 578.0 L366.0 578.0 L385.3 578.0 L404.7 578.0 L424.1 578.0 L443.5 578.0 L462.8 578.0 L482.2 578.0 L501.6 578.0 L520.9 578.0 L540.3 578.0 L559.7 578.0 L579.1 578.0 L598.4 578.0 L617.8 578.0 L637.2 578.0 L656.5 578.0 L675.9 578.0 L695.3 578.0 L714.7 578.0 L734.0 578.0 L753.4 578.0 L772.8 578.0 L792.2 578.0 L811.5 578.0 L830.9 578.0 L850.3 578.0 L869.6 578.0 L889.0 578.0 L908.4 578.0 L927.8 578.0 L947.1 578.0 L966.5 578.0 L985.9 578.0 L1005.3 578.0 L1024.6 578.0 L1044.0 578.0 L1044 578 L56 578 Z" fill="url(#activity-fill)"/>
+  <path d="M56.0 578.0 L75.4 578.0 L94.7 578.0 L114.1 578.0 L133.5 578.0 L152.9 578.0 L172.2 578.0 L191.6 578.0 L211.0 578.0 L230.4 578.0 L249.7 578.0 L269.1 578.0 L288.5 578.0 L307.8 578.0 L327.2 578.0 L346.6 578.0 L366.0 578.0 L385.3 578.0 L404.7 578.0 L424.1 578.0 L443.5 578.0 L462.8 578.0 L482.2 578.0 L501.6 578.0 L520.9 578.0 L540.3 578.0 L559.7 578.0 L579.1 578.0 L598.4 578.0 L617.8 578.0 L637.2 578.0 L656.5 578.0 L675.9 578.0 L695.3 578.0 L714.7 578.0 L734.0 578.0 L753.4 578.0 L772.8 578.0 L792.2 578.0 L811.5 578.0 L830.9 578.0 L850.3 578.0 L869.6 578.0 L889.0 578.0 L908.4 578.0 L927.8 578.0 L947.1 578.0 L966.5 578.0 L985.9 578.0 L1005.3 578.0 L1024.6 578.0 L1044.0 578.0" fill="none" stroke="url(#activity-line)" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
   <text class="chart-label" x="56.0" y="607" text-anchor="middle">Dec</text>
 <text class="chart-label" x="249.7" y="607" text-anchor="middle">Mar</text>
 <text class="chart-label" x="443.5" y="607" text-anchor="middle">May</text>
